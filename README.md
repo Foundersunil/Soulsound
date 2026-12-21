@@ -23,4 +23,4 @@ Individual experiences vary. Specific brainwave entrainment and health outcomes 
 
 ## Project status
 
-This documentation describes the existing implementation based on code review; runtime testing has not been performed as part of this review. See the roadmap for planned improvements. License selection is pending.
+This documentation describes the existing implementation based on code review; runtime testing has not been performed as part of this review. See the roadmap for planned improvements. Original project code is licensed under Apache-2.0; see [LICENSE](LICENSE). Third-party materials retain their own terms; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). A full resolved-dependency audit and runtime testing remain pending before release. External audio content is not currently populated.
