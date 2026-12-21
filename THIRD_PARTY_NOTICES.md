@@ -12,9 +12,9 @@ No runtime testing or full dependency resolution has been performed as part of t
 
 Upstream repository license metadata identifies AndroidX, kotlinx.coroutines, Firebase Android SDK and Moshi as Apache-2.0, and JUnit 4 as EPL-1.0. Robolectric's upstream LICENSE begins with MIT terms; additional notices and exact release terms remain to be checked. Retrofit and OkHttp upstream lookups redirected or failed; exact release licenses remain unverified. These are upstream observations, not a resolved artifact audit.
 
-The complete main-branch tracked-file inventory contains no standalone audio or font files. The audio engine synthesizes PCM using AudioTrack and also supports MediaPlayer playback; external media rights remain unverified. Typography uses FontFamily.Default. Launcher icon WebP/XML files are present; their provenance remains unverified.
+The complete main-branch tracked-file inventory contains no standalone audio or font files. The audio engine synthesizes PCM using AudioTrack and also supports MediaPlayer playback; external media rights remain unverified. Typography uses FontFamily.Default. Launcher icon WebP/XML files are present; the maintainer confirms these are original AI-assisted assets created for SoulSound. This is a maintainer declaration, not independent provenance verification.
 
-Before release, resolve the Gradle dependency graph, check artifact-level licenses and notices, and verify icon and external-media rights. Do not treat this preliminary review as a release clearance.
+Before release, resolve the Gradle dependency graph, check artifact-level licenses and notices, and review rights for any newly added assets or external media. Do not treat this preliminary review as a release clearance.
 
 ## Maintainer clarification
 
