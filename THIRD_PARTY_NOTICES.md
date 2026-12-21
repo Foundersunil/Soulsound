@@ -7,3 +7,11 @@ The Gradle configuration declares AndroidX, Kotlin and kotlinx.coroutines, Fireb
 Firebase services are subject to their own service terms. Contributors must not commit private credentials, signing keys or proprietary assets without authorization.
 
 No runtime testing or full dependency resolution has been performed as part of this documentation review.
+
+## Review evidence — 2026-12-21
+
+Upstream repository license metadata identifies AndroidX, kotlinx.coroutines, Firebase Android SDK and Moshi as Apache-2.0, and JUnit 4 as EPL-1.0. Robolectric's upstream LICENSE begins with MIT terms; additional notices and exact release terms remain to be checked. Retrofit and OkHttp upstream lookups redirected or failed; exact release licenses remain unverified. These are upstream observations, not a resolved artifact audit.
+
+The complete main-branch tracked-file inventory contains no standalone audio or font files. The audio engine synthesizes PCM using AudioTrack and also supports MediaPlayer playback; external media rights remain unverified. Typography uses FontFamily.Default. Launcher icon WebP/XML files are present; their provenance remains unverified.
+
+Before release, resolve the Gradle dependency graph, check artifact-level licenses and notices, and verify icon and external-media rights. Do not treat this preliminary review as a release clearance.
