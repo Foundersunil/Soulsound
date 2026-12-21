@@ -15,3 +15,7 @@ Upstream repository license metadata identifies AndroidX, kotlinx.coroutines, Fi
 The complete main-branch tracked-file inventory contains no standalone audio or font files. The audio engine synthesizes PCM using AudioTrack and also supports MediaPlayer playback; external media rights remain unverified. Typography uses FontFamily.Default. Launcher icon WebP/XML files are present; their provenance remains unverified.
 
 Before release, resolve the Gradle dependency graph, check artifact-level licenses and notices, and verify icon and external-media rights. Do not treat this preliminary review as a release clearance.
+
+## Maintainer clarification
+
+The maintainer confirms that external audio content is not currently populated; playback support is planned for future content. Future uploads require their own rights review before distribution. This does not constitute a claim of rights over future media.
